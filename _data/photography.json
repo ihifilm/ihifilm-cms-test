@@ -2,7 +2,6 @@
   "copyright": "© Iraj Habashi. All rights reserved.",
   "usage": "Use of these photographs is permitted only with proper credit to the photographer, Iraj Habashi.",
   "intro": "Photography is one of Iraj Habashi’s passions.",
-  "closing": "More photographs will be uploaded soon.",
   "photos": [
     {
       "image": "/images/31802f5ce95007bd.webp",
@@ -87,6 +86,10 @@
       "alt": "Man working among tools",
       "full_image": "/images/25b9dd4f08922e3e.webp",
       "scale": 100
+    },
+    {
+      "image": "/images/dsc-0073-2.jpg"
     }
-  ]
+  ],
+  "closing": "More photographs will be uploaded soon. "
 }
